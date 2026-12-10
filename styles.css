@@ -894,5 +894,5 @@ html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { fon
   html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { font-size: 1.55rem; }
 }
 
-/* "How it goes": light card white, to contrast with the red button beside it */
-.hello .btn.ghost { background: var(--blue); color: var(--ink); box-shadow: none; }
+/* "How it goes": outline at rest; light white (not red) when hovered or tapped */
+.hello .btn.ghost:hover, .hello .btn.ghost:active { background: var(--blue) !important; color: var(--ink) !important; }
