@@ -874,7 +874,7 @@ html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { fon
 .site-header.solid .btn:hover, .site-header.solid .btn:active,
 form .btn:hover, form .btn:active,
 .hello .btn:not(.ghost):hover, .hello .btn:not(.ghost):active { background: #8a3741 !important; }
-.cta .btn:hover, .cta .btn:active { background: #ead9bd !important; color: var(--crimson) !important; }
+.cta .btn:hover, .cta .btn:active { background: var(--cream-2) !important; color: var(--crimson) !important; }
 
 /* Menu card: smaller, with more of the tomato photo around it */
 .poster-stage { padding: clamp(60px, 12%, 92px) clamp(34px, 10%, 60px); }
@@ -893,3 +893,6 @@ html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { fon
   .poster { padding: 26px 12px 22px; }
   html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { font-size: 1.55rem; }
 }
+
+/* "How it goes": light card white, to contrast with the red button beside it */
+.hello .btn.ghost { background: var(--blue); color: var(--ink); box-shadow: none; }
