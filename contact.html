@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-fonts="trial">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Kelsey Coney, Private Chef</title>
+  <meta name="description" content="Tell Kelsey Coney about your table. Private chef dinners from Marin to Monterey.">
+  <meta name="theme-color" content="#702b33">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kelsey Coney">
+  <meta property="og:title" content="Contact — Kelsey Coney, Private Chef">
+  <meta property="og:description" content="Tell Kelsey Coney about your table. Private chef dinners from Marin to Monterey.">
+  <meta property="og:image" content="images/og-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,600;6..12,800&family=Jost:wght@400;500;600&family=La+Belle+Aurore&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header solid">
+  <div class="wrap">
+    <a class="logo" href="index.html">Kelsey <em>Coney</em></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="btn small" href="contact.html" aria-current="page">Say hello</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="padding-top:clamp(40px,6vw,72px)">
+    <div class="wrap">
+      <h1 style="max-width:11ch">Tell me about <em>your table.</em></h1>
+      <p class="lede" style="margin-top:28px;max-width:50ch">Who’s coming, what you’re hoping the night feels like, anything you’re worried about. Messy and half-formed is totally fine. I’ll read it and write back myself.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap two-col flip">
+      <form id="inquiry" data-to="hello@kelseyconey.com" class="reveal">
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="where">Where’s dinner?</label>
+            <input id="where" name="where" type="text" placeholder="Town or neighborhood">
+          </div>
+          <div class="field">
+            <label for="when">Roughly when?</label>
+            <input id="when" name="when" type="text" placeholder="A date, a season, “sometime in spring”">
+          </div>
+          <div class="field">
+            <label for="guests">How many people?</label>
+            <input id="guests" name="guests" type="text" placeholder="6, 12, 24…">
+          </div>
+          <div class="field">
+            <label for="kind">What kind of evening?</label>
+            <select id="kind" name="kind">
+              <option>A dinner party at home</option>
+              <option>A retreat</option>
+              <option>A group or small business event</option>
+              <option>Meal prep</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="story">Tell me the story</label>
+            <textarea id="story" name="story" placeholder="The occasion, the people, what they love to eat, what they can’t eat."></textarea>
+          </div>
+        </div>
+        <p class="form-note">This opens an email in your mail app with everything filled in. Just hit send.</p>
+        <button class="btn" type="submit" style="margin-top:12px">Send it my way</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="reveal">
+        <div class="aside-card contact-card">
+          <span class="label">Good to know</span>
+          <ul>
+            <li><strong>What do I need to plan?</strong> Nothing. You don’t need a menu in mind. That’s my job.</li>
+            <li><strong>Allergies and dietary needs?</strong> Tell me everything up front and I’ll cook around it.</li>
+            <li><strong>Who cleans up?</strong> I do. Your kitchen will be cleaner than I found it.</li>
+            <li><strong>How big can it be?</strong> Intimate dinners, big gatherings, retreats, work events. Tell me about yours.</li>
+            <li><strong>Do you do the shopping?</strong> Yes. I plan, shop, and prep.</li>
+            <li><strong>Do I need a big kitchen or special equipment?</strong> No. I work with what you have, and I bring what I need. Most of my favorite dinners happen in ordinary kitchens.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="big">Good Food. <em>Made with Love.</em></div>
+      <ul class="label">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul class="label">
+        <li>Cooking from Marin to Monterey</li>
+        <li><a href="mailto:hello@kelseyconey.com">hello@kelseyconey.com</a></li>
+        <li><a href="tel:+18314061880">(831) 406-1880</a></li>
+      </ul>
+    </div>
+    <div class="fine label">
+      <span>© <span id="yr">2026</span> Kelsey Coney</span>
+      <span>Private chef, Bay Area</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
