@@ -989,3 +989,6 @@ html h1 em, html h2 em, html h3 em, html .site-footer .big em { font-style: norm
   .egg-split h1 { max-width: 9ch; }
   .egg-split p.lede { max-width: 28ch; }
 }
+
+/* Story photo sits level with the middle of the writing */
+@media (min-width: 821px) { .two-col.story { align-items: center; } }
