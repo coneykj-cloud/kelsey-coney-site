@@ -971,10 +971,7 @@ html h1 em, html h2 em, html h3 em, html .site-footer .big em { font-style: norm
 .site-footer .reach a { font-size: .92rem; letter-spacing: .13em; color: rgba(248,242,232,.68); }
 .site-footer .reach a:hover { color: var(--cream); }
 
-/* First screen says what you do; photo beside the intro */
-.hero-where { margin: 22px auto 0; text-align: center; max-width: none; color: var(--cream); }
-.hero.center .hero-btn { margin-top: 24px; background: var(--cream); color: var(--ink); }
-.hero.center .wrap { padding-bottom: 64px; }
+/* Photo beside the intro */
 
 .meet { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 6vw, 88px); align-items: center; text-align: left; margin-top: 40px; }
 .meet .meet-photo { aspect-ratio: 4 / 5; width: 100%; border-radius: 6px; background-size: cover; background-position: center 20%; }
@@ -983,3 +980,12 @@ html h1 em, html h2 em, html h3 em, html .site-footer .big em { font-style: norm
 .meet .actions { justify-content: flex-start; }
 
 @media (max-width: 820px) { .meet { grid-template-columns: 1fr; } }
+
+/* About opening: words on dark brown, food photo beside them (full width on phones) */
+@media (min-width: 821px) {
+  .egg-split { background: var(--ink); }
+  .egg-split .photo { left: 44%; }
+  .egg-split::after { display: none; }
+  .egg-split h1 { max-width: 9ch; }
+  .egg-split p.lede { max-width: 28ch; }
+}
