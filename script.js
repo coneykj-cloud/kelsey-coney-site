@@ -84,3 +84,27 @@ cards.forEach((c) => {
   c.addEventListener('click', toggle);
   c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
 });
+
+// Floating quick links: tucked away at the very top (the header is there), shown once you scroll.
+const dock = document.querySelector('.dock');
+if (dock) {
+  const sync = () => dock.classList.toggle('away', window.scrollY < 140);
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+}
+
+// Testimonials: click through with the arrows.
+const quotes = document.querySelectorAll('.quote');
+const quoteNav = document.querySelector('.quote-nav');
+if (quoteNav && quotes.length > 1) {
+  let at = 0;
+  const count = quoteNav.querySelector('.quote-count');
+  const show = (n) => {
+    at = (n + quotes.length) % quotes.length;
+    quotes.forEach((q, i) => q.classList.toggle('is-on', i === at));
+    count.textContent = `${at + 1} / ${quotes.length}`;
+  };
+  quoteNav.hidden = false;
+  quoteNav.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => show(at + Number(b.dataset.step))));
+  show(0);
+}

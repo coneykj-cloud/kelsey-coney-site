@@ -23,7 +23,7 @@
 
 <header class="site-header solid">
   <div class="wrap">
-    <a class="logo" href="index.html">Kelsey <em>Coney</em></a>
+    <a class="logo" href="index.html" aria-label="Kelsey Coney"><span class="logo-name">Ke<span class="k-l">l</span><span class="k-s">s</span><span class="k-e">e</span>y <em>Coney</em></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a class="nav-link" href="index.html">Home</a>
@@ -105,14 +105,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="top">
-      <div class="big">Good Food. <em>Made with Love.</em></div>
-      <ul class="label">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <ul class="label">
-        <li>Cooking from Marin to Monterey</li>
+      <div>
+        <div class="big">Good Food. <em>Made with Love.</em></div>
+        <p class="serving label">Cooking from Marin to Monterey</p>
+      </div>
+      <ul class="reach">
         <li><a href="mailto:hello@kelseyconey.com">hello@kelseyconey.com</a></li>
         <li><a href="tel:+18314061880">(831) 406-1880</a></li>
       </ul>
@@ -123,6 +120,12 @@
     </div>
   </div>
 </footer>
+
+<nav class="dock" aria-label="Quick links">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a class="dock-cta" href="contact.html" aria-current="page">Say hello</a>
+</nav>
 
 <script src="script.js"></script>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>

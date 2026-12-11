@@ -23,7 +23,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html">Kelsey <em>Coney</em></a>
+    <a class="logo" href="index.html" aria-label="Kelsey Coney"><span class="logo-name">Ke<span class="k-l">l</span><span class="k-s">s</span><span class="k-e">e</span>y <em>Coney</em></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a class="nav-link" href="index.html" aria-current="page">Home</a>
@@ -81,11 +81,21 @@
     <div class="photo" data-src="images/home-salad.jpg" style="background-position:center 55%" role="img" aria-label="Hands tossing a bowl of roasted beets, squash and greens"></div>
     <div class="wrap">
       <figure class="testimonial reveal">
-        <p class="pull">a breath of fresh air</p>
-        <blockquote>
+        <p class="pull">kind words</p>
+        <!-- To add a testimonial, copy one whole "quote" block and change the words. Arrows appear once there are two. -->
+        <div class="quotes" aria-live="polite">
+          <div class="quote is-on">
+            <blockquote>
           <p>“Kelsey was the PERFECT fit for the occasion, not just because she’s a great chef, but also because of her energy and spirit! She fit right in with the vibe of the group, made us feel relaxed and at home, and had a knack for knowing exactly the kind of nourishment we would need each day. She was a breath of fresh air and left me inspired to try new things upon returning home too!”</p>
         </blockquote>
-        <figcaption class="label">Retreat guest</figcaption>
+            <p class="who label">Retreat guest</p>
+          </div>
+        </div>
+        <div class="quote-nav" hidden>
+          <button type="button" data-step="-1" aria-label="Previous testimonial">&#8592;</button>
+          <span class="quote-count label"></span>
+          <button type="button" data-step="1" aria-label="Next testimonial">&#8594;</button>
+        </div>
       </figure>
     </div>
   </section>
@@ -167,14 +177,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="top">
-      <div class="big">Good Food. <em>Made with Love.</em></div>
-      <ul class="label">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <ul class="label">
-        <li>Cooking from Marin to Monterey</li>
+      <div>
+        <div class="big">Good Food. <em>Made with Love.</em></div>
+        <p class="serving label">Cooking from Marin to Monterey</p>
+      </div>
+      <ul class="reach">
         <li><a href="mailto:hello@kelseyconey.com">hello@kelseyconey.com</a></li>
         <li><a href="tel:+18314061880">(831) 406-1880</a></li>
       </ul>
@@ -185,6 +192,12 @@
     </div>
   </div>
 </footer>
+
+<nav class="dock" aria-label="Quick links">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="about.html">About</a>
+  <a class="dock-cta" href="contact.html">Say hello</a>
+</nav>
 
 <script src="script.js"></script>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>

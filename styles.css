@@ -896,3 +896,77 @@ html .poster span.menu-title, html[data-fonts="trial"] .poster .menu-title { fon
 
 /* "How it goes": outline at rest; light white (not red) when hovered or tapped */
 .hello .btn.ghost:hover, .hello .btn.ghost:active { background: var(--blue) !important; color: var(--ink) !important; }
+
+/* Headings in one upright style */
+html h1 em, html h2 em, html h3 em, html .site-footer .big em { font-style: normal; }
+
+/* Logo: closer words, and the l-s-e drawn together */
+.logo .k-s { margin-left: -.09em; }
+.logo .k-e { margin-left: -.09em; }
+.logo em { margin-left: -.32em; }
+
+/* Floating quick links */
+.dock {
+  position: fixed; z-index: 60; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; align-items: center; gap: 4px; padding: 5px; white-space: nowrap;
+  background: var(--blue); border: 1px solid rgba(36,30,25,.12); border-radius: 999px; box-shadow: 0 8px 24px rgba(36,30,25,.18);
+  transition: opacity .25s, transform .25s, visibility .25s;
+}
+.dock.away { opacity: 0; visibility: hidden; transform: translate(-50%, 12px); }
+.dock a {
+  font-family: var(--mono); font-size: .74rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink); text-decoration: none; padding: 10px 16px; border-radius: 999px;
+}
+.dock a:hover, .dock a[aria-current="page"] { background: var(--cream-2); }
+.dock a.dock-cta { background: var(--crimson); color: var(--cream); }
+.dock a.dock-cta:hover { background: #8a3741; }
+@media print { .dock { display: none; } }
+
+/* Footer: area under the tagline, larger contact details, room for the floating links */
+.site-footer { padding-bottom: 96px; }
+.site-footer .serving { margin: 18px 0 0; opacity: .85; }
+.site-footer .reach { align-self: center; gap: 12px; }
+.site-footer .reach a { font-family: var(--body); font-size: clamp(1.2rem, 2.2vw, 1.5rem); letter-spacing: .01em; }
+
+/* Testimonials click-through */
+.quotes { display: grid; }
+.quote { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity .35s; align-self: center; }
+.quote.is-on { visibility: visible; opacity: 1; }
+.testimonial .who { margin: 24px 0 0; color: var(--lime); }
+.quote-nav { display: flex; justify-content: center; align-items: center; gap: 20px; margin-top: 22px; }
+.quote-nav[hidden] { display: none; }
+.quote-nav button {
+  width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(248,242,232,.65); background: transparent;
+  color: var(--cream); font-size: 1.05rem; cursor: pointer;
+}
+.quote-nav button:hover { background: var(--cream); color: var(--crimson); }
+.testimonial .who { text-align: center; margin-inline: auto; max-width: none; width: 100%; }
+
+/* Floating links: smaller, see-through, soft square corners like the cards and buttons */
+.dock { gap: 2px; padding: 3px; border-radius: 10px; background: rgba(252,249,244,.66); -webkit-backdrop-filter: blur(10px) saturate(1.2); backdrop-filter: blur(10px) saturate(1.2); border-color: rgba(36,30,25,.10); box-shadow: 0 4px 14px rgba(36,30,25,.12); }
+.dock a { font-size: .66rem; padding: 8px 12px; border-radius: 7px; }
+.dock a:hover, .dock a[aria-current="page"] { background: rgba(36,30,25,.08); }
+.dock a.dock-cta { background: rgba(112,43,51,.88); }
+.dock a.dock-cta:hover { background: #8a3741; }
+
+/* How it goes: five steps condensed to the same height as the menu, so both sit on one screen */
+@media (min-width: 821px) {
+  #how { padding-block: 56px 64px; }
+  #how .two-col.flip { grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: stretch; }
+  #how .two-col > .reveal:first-child { display: flex; flex-direction: column; }
+  #how .steps { flex: 1; display: flex; flex-direction: column; }
+  #how .steps li { flex: 1 0 auto; align-content: center; grid-template-columns: 34px 1fr; column-gap: 10px; row-gap: 3px; padding: 11px 0; }
+  #how .steps h3 { font-size: clamp(1.05rem, 1.6vw, 1.28rem); margin: 0; line-height: 1.25; }
+  #how .steps p { font-size: .9rem; line-height: 1.45; }
+  #how .steps li::before { font-size: .8rem; padding-top: 4px; }
+  #how .poster-stage { display: flex; flex-direction: column; justify-content: center; padding-block: 44px; }
+}
+
+/* Footer contact: back to the spaced capitals used before, at the larger size */
+.site-footer .reach a { font-family: var(--mono); font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: clamp(1.2rem, 2vw, 1.4rem); }
+@media (max-width: 420px) { .site-footer .reach a { font-size: 1.05rem; letter-spacing: .07em; } }
+
+/* Footer contact: quieter, a step up from the small labels */
+.site-footer .reach { gap: 8px; }
+.site-footer .reach a { font-size: .92rem; letter-spacing: .13em; color: rgba(248,242,232,.68); }
+.site-footer .reach a:hover { color: var(--cream); }
